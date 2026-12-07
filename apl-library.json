@@ -1,0 +1,20 @@
+{
+  "name": "pytest_forked",
+  "package": "pytest-forked",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_forked — مكتبة pytest_forked للغة APL للغة APL",
+  "description": "مكتبة pytest_forked للغة APL. كلمات عربية للغة APL تلف حزمة pytest_forked.",
+  "entry": "pytest_forked_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-forked"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_forked"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_forked"
+}
